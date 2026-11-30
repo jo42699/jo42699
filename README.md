@@ -39,7 +39,7 @@ OpenAI · Gemini · Claude · Hugging Face
 
 | Category           | Technologies                                                   |
 | :----------------- | :------------------------------------------------------------- |
-| **Languages**      | Python, C, C++, C#, Rust, Go, TypeScript, JavaScript, Bash     |
+| **Languages**      | Python, C, C++, C#, Rust, TypeScript, JavaScript, Bash     |
 | **Backend**        | FastAPI, Django, Node.js, Express, GraphQL, REST, WebSockets   |
 | **Frontend**       | React, Next.js, Tailwind CSS, HTML, CSS                        |
 | **Cloud & DevOps** | AWS, GCP, Azure, Docker, Kubernetes, Terraform, GitHub Actions |
